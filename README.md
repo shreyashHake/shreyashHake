@@ -1,8 +1,8 @@
-# Hi there! <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px" height="29px">
+# 👋 Hi there! I am Shreyash
 <p align="center">
 <a href="https://twitter.com/HakeShreyash" target="_blank"><img align="center" src="https://www.vectorlogo.zone/logos/twitter/twitter-tile.svg" alt="shreyashHake" height="35" width="35" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/shreyash-hake-7b3b20193/" target="_blank"><img align="center" src="https://www.vectorlogo.zone/logos/linkedin/linkedin-tile.svg" alt="shreyashHake" height="35" width="35" /></a>&nbsp;
-<a href="https://discord.com/channels/$hréyàsh#8235" target="_blank"><img align="center" src="https://www.vectorlogo.zone/logos/discordapp/discordapp-tile.svg" alt="shreyashHake#4040" height="35" width="35" /></a>&nbsp;
+<!-- <a href="https://discord.com/channels/$hréyàsh#8235" target="_blank"><img align="center" src="https://www.vectorlogo.zone/logos/discordapp/discordapp-tile.svg" alt="shreyashHake#4040" height="35" width="35" /></a>&nbsp; -->
 </p>
 
 <!-- Image 1 :  to add hover
@@ -35,14 +35,12 @@ Git stats :
   <img style="margin-right: 15px" src="https://upload.vectorlogo.zone/logos/javascript/images/239ec8a4-163e-4792-83b6-3f6d96911757.svg" alt="JavaScript" width="50" height="50"/>
 </p>
 
-
----
-
+<!-- 
 ### <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif" width="35px" height="35px"> Github Stats:
 
 <p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=shreyashHake&show_icons=true&locale=en&layout=compact" alt="shreyashHake" /></p>
 
-<h6 align='center'> 𝐈𝐦𝐚𝐠𝐞 𝐂𝐫𝐞𝐝𝐢𝐭𝐬:  All credits to the respective owner of the .gif .svg and .png files used </h6>
+<h6 align='center'> 𝐈𝐦𝐚𝐠𝐞 𝐂𝐫𝐞𝐝𝐢𝐭𝐬:  All credits to the respective owner of the .gif .svg and .png files used </h6> -->
 
 ---
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=shreyashHake&label=Profile%20views&color=0e75b6&style=flat" alt="shreyashHake" /> </p>
