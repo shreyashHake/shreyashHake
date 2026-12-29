@@ -1,7 +1,7 @@
 # 👋 Hi there! I am Shreyash
 <p align="center">
 <a href="https://twitter.com/HakeShreyash" target="_blank"><img align="center" src="https://www.vectorlogo.zone/logos/twitter/twitter-tile.svg" alt="shreyashHake" height="35" width="35" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/shreyash-hake-7b3b20193/" target="_blank"><img align="center" src="https://www.vectorlogo.zone/logos/linkedin/linkedin-tile.svg" alt="shreyashHake" height="35" width="35" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/shreyashhake/" target="_blank"><img align="center" src="https://www.vectorlogo.zone/logos/linkedin/linkedin-tile.svg" alt="shreyashHake" height="35" width="35" /></a>&nbsp;
 <!-- <a href="https://discord.com/channels/$hréyàsh#8235" target="_blank"><img align="center" src="https://www.vectorlogo.zone/logos/discordapp/discordapp-tile.svg" alt="shreyashHake#4040" height="35" width="35" /></a>&nbsp; -->
 </p>
 
